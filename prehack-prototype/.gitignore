@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.inkbridge-data/
+npm-debug.log*
+*.tsbuildinfo
